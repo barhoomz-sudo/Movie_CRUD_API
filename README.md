@@ -1,2 +1,5 @@
 # Movie_CRUD_API
-movie CRUD API in Go
+
+
+
+![project workflow](./movie_CRUD_API.png)
